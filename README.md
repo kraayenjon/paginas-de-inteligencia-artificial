@@ -161,6 +161,7 @@ Hay 21 herramientas de productividad en total: [ver categoría completa](https:/
 | [GitHub Copilot](https://github.com/copilot) | Asistente de programación basado en IA que autocompleta y sugiere código mientras desarrollas. | — |
 | [Bolt.new](https://bolt.new/) | Genera y despliega código full-stack a partir de un prompt. | — |
 | [Google Antigravity](https://antigravity.google/) | Plataforma de desarrollo impulsada por IA autónoma que desafía a Visual Studio Code y otros editores tradicionales. | — |
+| [9RouterX](https://9routerx.yanstd.dev) | Gateway LLM autoalojado en un solo binario Go (MIT) con panel web, traducción OpenAI/Anthropic/Gemini y failover para Claude Code, Cursor y Cline. | Gratis / Open Source |
 
 Hay 16 herramientas de código en total: [ver categoría completa](https://queia.es/categorias/codigo).
 
